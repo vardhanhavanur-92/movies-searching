@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub | Contact Us</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-section{
+            padding:120px 8% 60px;
+            min-height:100vh;
+            background:#111;
+        }
+
+        .contact-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .contact-title h1{
+            color:#ff3c3c;
+            font-size:45px;
+            margin-bottom:10px;
+        }
+
+        .contact-title p{
+            color:#bbb;
+            font-size:18px;
+        }
+
+        .contact-container{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:40px;
+        }
+
+        .contact-info,
+        .contact-form{
+            background:#1b1b1b;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 10px 25px rgba(0,0,0,.4);
+        }
+
+        .contact-info h2,
+        .contact-form h2{
+            color:#ff3c3c;
+            margin-bottom:20px;
+        }
+
+        .contact-info p{
+            color:#ddd;
+            margin-bottom:18px;
+            line-height:1.8;
+        }
+
+        .contact-form form{
+            display:flex;
+            flex-direction:column;
+        }
+
+        .contact-form input,
+        .contact-form textarea{
+            margin-bottom:18px;
+            padding:14px;
+            border:none;
+            border-radius:8px;
+            background:#2b2b2b;
+            color:white;
+            font-size:16px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus{
+            outline:2px solid #ff3c3c;
+        }
+
+        .contact-form textarea{
+            resize:vertical;
+            min-height:150px;
+        }
+
+        .contact-form button{
+            padding:14px;
+            border:none;
+            border-radius:8px;
+            background:#ff3c3c;
+            color:white;
+            font-size:17px;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        .contact-form button:hover{
+            background:#ff2020;
+        }
+
+        @media(max-width:768px){
+            .contact-container{
+                grid-template-columns:1fr;
+            }
+
+            .contact-title h1{
+                font-size:34px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">🎬 MovieHub</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="movie.html">Movies</a>
+        <a href="series.html">Series</a>
+        <a href="trending.html">Trending</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="contact-section">
+
+    <div class="contact-title">
+        <h1>Contact MovieHub</h1>
+        <p>Have questions, suggestions, or feedback? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Get in Touch</h2>
+
+            <p>📍 <strong>Address:</strong><br>
+            123 Movie Street,<br>
+            Film City, India</p>
+
+            <p>📞 <strong>Phone:</strong><br>
+            +91 98765 43210</p>
+
+            <p>📧 <strong>Email:</strong><br>
+            support@moviehub.com</p>
+
+            <p>🕒 <strong>Working Hours:</strong><br>
+            Monday - Saturday<br>
+            9:00 AM - 6:00 PM</p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send a Message</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required>
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Subject"
+                    required>
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 MovieHub | All Rights Reserved</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const name=document.getElementById("name").value;
+
+    alert("Thank you, "+name+"! Your message has been sent successfully.");
+
+    this.reset();
+
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

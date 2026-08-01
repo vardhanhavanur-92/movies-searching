@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieHub | Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .login-section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 100px 20px;
+            background:
+            linear-gradient(
+                rgba(255, 98, 98, 0.75),
+                rgba(255, 16, 16, 0.75)
+            ),
+            url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+            center/cover;
+        }
+
+        .login-box {
+            width: 400px;
+            max-width: 100%;
+            background:#1c1c1c;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:
+            0 10px 30px rgba(0,0,0,.6);
+        }
+
+        .login-box h1 {
+            text-align:center;
+            color:#ff3c3c;
+            margin-bottom:30px;
+            font-size:35px;
+        }
+
+        .login-box input {
+            width:100%;
+            padding:15px;
+            margin-bottom:20px;
+            border:none;
+            outline:none;
+            background:#2b2b2b;
+            color:white;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        .login-box input:focus {
+            outline:2px solid #ff3c3c;
+        }
+
+        .login-btn {
+            width:100%;
+            padding:15px;
+            background:#ff3c3c;
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:17px;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        .login-btn:hover {
+            background:#d90000;
+        }
+
+        .login-links {
+            text-align:center;
+            margin-top:20px;
+            color:#aaa;
+        }
+
+        .login-links a {
+            color:#ff3c3c;
+            text-decoration:none;
+        }
+
+        .remember {
+            display:flex;
+            align-items:center;
+            gap:10px;
+            margin-bottom:20px;
+            color:#ccc;
+        }
+        .remember input {
+            width:auto;
+            margin:0;
+        }
+
+    </style>
+</head>
+<body>
+<header>
+
+    <div class="logo">
+        🎬 MovieHub
+    </div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="movie.html">Movies</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+
+    </nav>
+</header>
+
+<section class="login-section">
+    <div class="login-box">
+        <h1>Login</h1>
+        <form id="loginForm">
+
+            <input 
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+            required>
+
+            <input 
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+            required>
+
+            <div class="remember">
+
+                <input type="checkbox" id="remember">
+
+                <label for="remember">
+                    Remember me
+                </label>
+
+            </div>
+            <button class="login-btn" type="submit">
+                Login
+            </button>
+        </form>
+        
+    </div>
+</section>
+
+<footer>
+
+    <p>
+        © 2026 MovieHub | All Rights Reserved
+    </p>
+
+</footer>
+<script>
+document
+.getElementById("loginForm")
+.addEventListener("submit", function(event){
+    event.preventDefault();
+    let email =
+    document.getElementById("email").value;
+    let password =
+    document.getElementById("password").value;
+    alert(
+        "Welcome back to MovieHub!\nLogin successful for: "
+        + email
+    );
+    this.reset();
+});
+
+</script>
+<script src="script.js"></script>
+<script src="home.html"></script>
+</body>
+
+</html>
